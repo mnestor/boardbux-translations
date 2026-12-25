@@ -226,6 +226,11 @@
   "pay.who": "Who",
   "pay.toWho": "To who?",
   "pay.fromWho": "From who?",
+  "pay.has": {
+    "after=none": "{name} has {amount}",
+    "other": "{name} has {amount} · {after} after"
+  },
+  "tile.has": "{name}, {amount}",
   "pad.clear": "Clear",
   "pad.each": "each",
   "pad.note": {
@@ -280,6 +285,7 @@
       "other": "Your money, {amount}, {waiting} waiting. Requests and transactions"
     }
   },
+  "frame.others": "The other players' money",
   "filter.title": "Show",
   "filter.Everyone": "Everyone",
   "filter.Mine": "Mine",
