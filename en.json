@@ -1,0 +1,884 @@
+{
+  "who.you": "you",
+  "who.me": "me",
+  "who.bank": {
+    "view=bank": "bank",
+    "other": "the bank"
+  },
+  "who.banker": "Banker",
+  "who.everyone": "everyone",
+  "who.players": {
+    "one": "{count} player",
+    "other": "{count} players"
+  },
+  "log.joined": {
+    "amount=none": "{by} joined the game",
+    "other": "{by} joined the game with {amount}"
+  },
+  "log.cameBack": {
+    "amount=none": "{by} came back",
+    "other": "{by} came back with {amount}"
+  },
+  "log.cameBackOwing": {
+    "amount=none": "{by} came back",
+    "points": "{by} came back, at −{amount}",
+    "other": "{by} came back, owing {amount}"
+  },
+  "log.undid": "{by} undid: {what}",
+  "log.did": "{by} {did}",
+  "log.left": {
+    "amount=none": "{by} left",
+    "points": "{by} left with {amount}",
+    "other": "{by} left, and {amount} went back to the bank"
+  },
+  "log.removed": {
+    "amount=none": "{by} removed {who}",
+    "points": "{by} removed {who}, who had {amount}",
+    "other": "{by} removed {who}, and {amount} went back to the bank"
+  },
+  "log.scored": {
+    "amount=none": "{by} scored",
+    "other": "{by} scored {amount}"
+  },
+  "log.added": {
+    "amount=none": {
+      "who=you": "{by} added to your score",
+      "other": "{by} added to {who}'s score"
+    },
+    "other": {
+      "who=you": "{by} added {amount} to your score",
+      "other": "{by} added {amount} to {who}'s score"
+    }
+  },
+  "log.tookOff": {
+    "amount=none": {
+      "own": {
+        "by=you": "{by} took points off your own score",
+        "other": "{by} took points off their own score"
+      },
+      "who=you": "{by} took points off your score",
+      "other": "{by} took points off {who}'s score"
+    },
+    "other": {
+      "own": {
+        "by=you": "{by} took {amount} off your own score",
+        "other": "{by} took {amount} off their own score"
+      },
+      "who=you": "{by} took {amount} off your score",
+      "other": "{by} took {amount} off {who}'s score"
+    }
+  },
+  "log.paid": {
+    "amount=none": "{from} paid {to}",
+    "amount=each": "{from} paid {to} {amount} each",
+    "other": "{from} paid {to} {amount}"
+  },
+  "log.hadPay": {
+    "amount=none": "{by} had {from} pay {to}",
+    "amount=each": "{by} had {from} pay {to} {amount} each",
+    "other": "{by} had {from} pay {to} {amount}"
+  },
+  "log.took": {
+    "amount=none": "{by} took money from the bank",
+    "other": "{by} took {amount} from the bank"
+  },
+  "request.asks": {
+    "to=you": "{to} asked {from} for {amount}",
+    "other": "{to} asks {from} for {amount}"
+  },
+  "request.declined": "{from} said no to {amount}",
+  "rule.start": "Everyone starts with {amount}",
+  "rule.autolock": "Nobody new can join once the game starts",
+  "rule.access.banker": "Only the banker pays out from the bank",
+  "rule.access.trusted": "Players take what they are owed from the bank",
+  "rule.access.ask": "Players ask the bank, and the banker approves",
+  "rule.exception.banker": "Exception: {name} cannot take or ask for bank money",
+  "rule.exception.trusted": "Exception: {name} can take money from the bank",
+  "rule.exception.ask": "Exception: {name} can ask the bank for money",
+  "rule.hidden": {
+    "on": "Players see only their own total, until the end",
+    "other": "Everyone sees each other's totals"
+  },
+  "rule.debt": {
+    "on": "Players can spend more than they have",
+    "other": "Nobody can spend more than they have"
+  },
+  "rule.fixes.banker": "Only the banker can undo a payment, at any time",
+  "rule.fixes.banker-sender": "The banker can undo a payment at any time, and the sender within {seconds} seconds",
+  "rule.fixes.brief": "The banker and the sender can undo a payment, only within {seconds} seconds",
+  "rule.fixes.anyone": "Anyone can undo a payment at any time",
+  "rule.between": "The banker can move money between players",
+  "rule.cents": "Amounts can have cents",
+  "rule.scoring.anyone": "Everyone can add points to any score",
+  "rule.scoring.self": "Players keep their own score",
+  "rule.scoring.self-host": "Players keep their own score, and the host can change any",
+  "rule.scoring.host": "Only the host keeps score",
+  "rule.scoring.undo": "Whoever can change a score can also undo a change to it",
+  "rule.target": "First to {target}",
+  "change.access.banker": "{by} let only the banker pay out from the bank",
+  "change.access.trusted": "{by} let players take money from the bank",
+  "change.access.ask": "{by} let players ask the bank for money",
+  "change.fixes.banker": "{by} let only the banker undo payments",
+  "change.fixes.banker-sender": "{by} let the banker undo a payment at any time, and the sender within {seconds} seconds",
+  "change.fixes.brief": "{by} limited undoing to {seconds} seconds, also for the banker",
+  "change.fixes.anyone": "{by} let anyone undo payments",
+  "change.scoring.anyone": "{by} let everyone add points to any score",
+  "change.scoring.self": "{by} let players keep only their own score",
+  "change.scoring.self-host": "{by} let players keep their own score, and the host change any",
+  "change.scoring.host": "{by} let only the host keep score",
+  "change.target": {
+    "off": "{by} removed the target",
+    "other": "{by} set the target to {amount}"
+  },
+  "change.start": "{by} set late joiners' money to {amount}",
+  "change.currency": "{by} changed the currency to {currency}",
+  "change.numbers": "{by} changed how amounts are written",
+  "change.hidden": {
+    "off": "{by} showed everyone's totals",
+    "other": "{by} hid everyone's totals"
+  },
+  "change.debt": {
+    "off": "{by} stopped debt",
+    "other": "{by} allowed debt"
+  },
+  "change.between": {
+    "off": "{by} stopped the banker moving money between players",
+    "other": "{by} let the banker move money between players"
+  },
+  "change.cents": {
+    "off": "{by} turned off cents",
+    "other": "{by} turned on cents"
+  },
+  "change.quick": "{by} changed the quick amounts",
+  "change.lock": {
+    "off": "{by} unlocked the game",
+    "other": "{by} locked the game"
+  },
+  "change.player.banker": "{by} stopped {name} taking money from the bank",
+  "change.player.trusted": "{by} let {name} take money from the bank",
+  "change.player.ask": "{by} let {name} ask the bank for money",
+  "change.player.reset": "{by} put {name} back on the game's bank rule",
+  "change.banker": {
+    "points": "{by} made {name} the host",
+    "other": "{by} made {name} the banker"
+  },
+  "points.counting": {
+    "target=none": "Counting points",
+    "other": "Counting points, first to {target}"
+  },
+  "points.most": {
+    "one": {
+      "who=you": "{names} have the most points",
+      "other": "{names} has the most points"
+    },
+    "other": "{names} have the most points"
+  },
+  "points.reached": "{names} reached {target}",
+  "points.again": {
+    "off": "{what} a moment ago. Take off {points} more?",
+    "other": "{what} a moment ago. Add {points} more?"
+  },
+  "door.wants": {
+    "amount=none": "{name} wants to join",
+    "other": "{name} wants to join with {amount}"
+  },
+  "common.close": "Close",
+  "tile.bank": "Bank",
+  "tile.everyone": "Everyone",
+  "tile.me": "Me",
+  "tile.you": "You",
+  "tile.from": "From {name}",
+  "tile.to": "To {name}",
+  "deal.pay": "Pay",
+  "deal.request": "Request",
+  "deal.take": "Take",
+  "deal.send": "Bank send",
+  "deal.collect": "Bank collect",
+  "deal.move": "Move",
+  "deal.pay.says": {
+    "who=none": "Pay",
+    "other": "Pay {who}"
+  },
+  "deal.request.says": {
+    "who=none": "Request",
+    "other": "Request from {who}"
+  },
+  "deal.take.says": {
+    "who=none": "Take",
+    "other": "Take from {who}"
+  },
+  "deal.send.says": {
+    "who=none": "Bank send",
+    "other": "Bank send to {who}"
+  },
+  "deal.collect.says": {
+    "who=none": "Bank collect",
+    "other": "Bank collect from {who}"
+  },
+  "deal.move.says": {
+    "from=none": "Move",
+    "to=none": "Move from {from}",
+    "other": "Move from {from} to {to}"
+  },
+  "deal.total": "{label} {total}",
+  "deal.says.total": "{what}, {total}",
+  "pay.title": "Pay",
+  "pay.who": "Who",
+  "pay.toWho": "To who?",
+  "pay.fromWho": "From who?",
+  "pad.clear": "Clear",
+  "pad.each": "each",
+  "pad.note": {
+    "minus": "Subtract {amount}",
+    "other": "Add {amount}"
+  },
+  "pad.key.÷": "divided by",
+  "pad.key.×": "times",
+  "pad.key.-": "minus",
+  "pad.key.+": "plus",
+  "pad.key.<": "Delete",
+  "pad.key.C": "Clear",
+  "pad.key..": {
+    "comma": "comma",
+    "other": "point"
+  },
+  "score.title": "Change a score",
+  "score.whose": "Whose score",
+  "score.scores": "Scores",
+  "score.log": "Log",
+  "score.hostKeeps": "{name} keeps score in this game",
+  "score.add": {
+    "amount=none": "Add points",
+    "who=you": "Add {amount}",
+    "other": "Add {amount} to {name}"
+  },
+  "score.remove": {
+    "amount=none": "Take off points",
+    "who=you": "Take {amount} off",
+    "other": "Take {amount} off {name}"
+  },
+  "score.add.short": "Add",
+  "score.remove.short": "Take off",
+  "score.add.switch": "Switch to adding",
+  "score.remove.switch": "Switch to taking off",
+  "game.end": "End game",
+  "common.back": "Back",
+  "common.ok": "OK",
+  "common.cancel": "Cancel",
+  "frame.name": {
+    "close": "{name}, close players and settings",
+    "back": "{name}, back to players and settings",
+    "other": "{name}, open players and settings"
+  },
+  "frame.purse": {
+    "points": {
+      "waiting=none": "Your score, {amount}. Scores and log",
+      "other": "Your score, {amount}, {waiting} waiting. Scores and log"
+    },
+    "other": {
+      "waiting=none": "Your money, {amount}. Requests and transactions",
+      "other": "Your money, {amount}, {waiting} waiting. Requests and transactions"
+    }
+  },
+  "filter.title": "Show",
+  "filter.Everyone": "Everyone",
+  "filter.Mine": "Mine",
+  "filter.In": "In",
+  "filter.Out": "Out",
+  "filter.all": "All",
+  "feed.title": {
+    "points": "Log",
+    "other": "Transactions"
+  },
+  "feed.empty": {
+    "points": "No points yet",
+    "other": "No payments yet"
+  },
+  "feed.older": "Show older",
+  "feed.undone": "This was undone",
+  "feed.undo": "Undo this",
+  "ended.title": {
+    "points": "Final scores",
+    "other": "Final totals"
+  },
+  "ended.kept": "Kept for {days} days after the end, then deleted.",
+  "ended.all": {
+    "points": "Full log",
+    "other": "All transactions"
+  },
+  "ended.reopen": "Reopen this game",
+  "ended.stay": "Playing again? Stay here until {name} starts it.",
+  "ended.again": "Play again",
+  "ended.again.ask": {
+    "points": "Play again with the same players and rules? This game's scores and log are cleared.",
+    "other": "Play again with the same players and rules? This game's totals and transactions are cleared."
+  },
+  "door.allow": "Allow",
+  "door.allow.ask": "Allow…",
+  "door.deny": "Deny",
+  "door.see": "See",
+  "door.change": {
+    "points": "Change the score",
+    "other": "Change the amount"
+  },
+  "request.approve": "Approve",
+  "request.decline": "Decline",
+  "request.pay": "Pay {amount}",
+  "request.more": "{count} more waiting",
+  "banner.sending.pay": {
+    "offline": "Will send when connected: your payment",
+    "other": "Sending your payment"
+  },
+  "banner.sending.points": {
+    "offline": "Will send when connected: your points",
+    "other": "Sending your points"
+  },
+  "banner.sending.undo": {
+    "offline": "Will send when connected: your undo",
+    "other": "Sending your undo"
+  },
+  "banner.sending.ask": {
+    "offline": "Will send when connected: your request",
+    "other": "Sending your request"
+  },
+  "banner.sending.answer": {
+    "offline": "Will send when connected: your answer",
+    "other": "Sending your answer"
+  },
+  "banner.undo": "Undo",
+  "banner.rules": {
+    "points": "The host changed the rules",
+    "other": "The banker changed the rules"
+  },
+  "banner.rules.see": "See rules",
+  "banner.banker": {
+    "points": {
+      "who=you": "You are the host now",
+      "other": "{name} is the host now"
+    },
+    "other": {
+      "who=you": "You are the banker now",
+      "other": "{name} is the banker now"
+    }
+  },
+  "game.leave": "Leave game",
+  "game.leave.ask": {
+    "points": "Leave this game? You get your score back if you join again from this phone.",
+    "other": "Leave this game? Your money goes back to the bank until you join again from this phone."
+  },
+  "game.end.ask": {
+    "points": "End the game for everyone and show the final scores? You can reopen it afterwards.",
+    "other": "End the game for everyone and show the final totals? You can reopen it afterwards."
+  },
+  "nav.help": "Help",
+  "nav.about": "About Boardbux",
+  "face.all": "All",
+  "tag.you": "You",
+  "tag.host": "Host",
+  "tag.banker": "Banker",
+  "tag.left": "Left",
+  "tag.noPhone": "No phone",
+  "tag.away": "Away",
+  "rules.title": "Rules",
+  "rules.change": "Change rules",
+  "player.options": "Options for {name}",
+  "player.access.title": "Can {name} take money from the bank?",
+  "player.access.same": "Same as the game",
+  "player.access.banker": "No, only the banker",
+  "player.access.trusted": "Yes, on trust",
+  "player.access.ask": "Yes, if you approve",
+  "player.handOver": {
+    "points": {
+      "away": "Make host: they must open Boardbux first",
+      "other": "Make host"
+    },
+    "other": {
+      "away": "Make banker: they must open Boardbux first",
+      "other": "Make banker"
+    }
+  },
+  "player.handOver.ask": {
+    "points": "Make {name} the host? You keep your score and become a normal player. Only {name} can change it back.",
+    "other": "Make {name} the banker? You keep your money and become a normal player. Only {name} can change it back."
+  },
+  "player.move": {
+    "phoneless": "Give them a phone",
+    "other": "Move to a new phone"
+  },
+  "player.remove": "Remove from the game",
+  "player.remove.ask": {
+    "points": {
+      "phoneless": "Remove {name}? Their score goes with them. You can add them again.",
+      "other": "Remove {name}? Their score goes with them. They can only come back if you let them in."
+    },
+    "other": {
+      "phoneless": "Remove {name}? Their money goes back to the bank. You can add them again.",
+      "other": "Remove {name}? Their money goes back to the bank. They can only come back if you let them in."
+    }
+  },
+  "move.title": {
+    "phoneless": "A phone for {name}",
+    "other": "Move {name}"
+  },
+  "move.step1": {
+    "phoneless": "On their phone, join game *{code}*",
+    "other": "On the new phone, join game *{code}*"
+  },
+  "move.step2": "Tap *I was already playing*",
+  "move.step3": "Enter this rejoin code:",
+  "move.hint": {
+    "phoneless": {
+      "points": "Works once, for 10 minutes. They then have the game on it.",
+      "other": "Works once, for 10 minutes. They then pay for themselves."
+    },
+    "other": "Works once, for 10 minutes. The old phone is then disconnected."
+  },
+  "invite.title": "Invite",
+  "invite.code": "Game code",
+  "invite.locked": "Locked",
+  "invite.joinAt": "Join at {address}",
+  "invite.share": "Share link",
+  "invite.share.title": "Join my Boardbux game",
+  "invite.copied": "Link copied",
+  "invite.copy": "Copy this link",
+  "lock.label": "Lock game",
+  "lock.hint": "Nobody new can join",
+  "lobby.title": {
+    "who=you": "Invite the table",
+    "other": "{name}'s game"
+  },
+  "lobby.remove": "Remove",
+  "lobby.remove.says": "Remove {name}",
+  "lobby.remove.ask": {
+    "phoneless": "Remove {name}? You can add them again.",
+    "locked": "Remove {name}? They cannot join again while the game is locked.",
+    "other": "Remove {name}? They can join again with the code."
+  },
+  "lobby.close": "Close game",
+  "lobby.close.ask": "Close this game for everyone?",
+  "lobby.leave.ask": "Leave this game?",
+  "lobby.starting": "Starting…",
+  "lobby.solo": "Play solo",
+  "lobby.start": {
+    "one": "Start with {count} player",
+    "other": "Start with {count} players"
+  },
+  "lobby.waiting": "Waiting for {name} to start",
+  "language.title": "Language",
+  "language.phone": "Same as this phone",
+  "push.title": "Notifications",
+  "push.offer": {
+    "points": "Get a notification when someone changes your score?",
+    "other": "Get a notification when someone pays or asks you?"
+  },
+  "push.offer.yes": "Turn on",
+  "push.offer.no": "Not now",
+  "push.install": "On an iPhone, these work only from the Home Screen:",
+  "push.install.1": "Tap Share, then *Add to Home Screen*",
+  "push.install.2": "Open Boardbux from there. You keep your seat",
+  "push.install.3": "Tap your name again to turn them on",
+  "push.blocked": "Blocked for this site. Allow them in your phone's settings, then reload.",
+  "push.off": {
+    "points": "Off. You can be told when someone changes your score.",
+    "other": "Off. You can be told when someone pays or asks you."
+  },
+  "push.on": {
+    "points": "On. You're told when someone changes your score while the app isn't open.",
+    "other": "On. You're told when someone pays or asks you while the app isn't open."
+  },
+  "push.turnOn": "Turn on notifications",
+  "push.turnOff": "Turn off notifications",
+  "push.failed": "This phone couldn't turn on notifications. Try again",
+  "start.lead": "Play money for any board game, or points. Free, with nothing to install.",
+  "start.new": "New game",
+  "start.join": "Join with a code",
+  "start.about": "About",
+  "start.opening": "Opening Boardbux…",
+  "saving.remembers": {
+    "rules": "Remembers your seat, name and rules.",
+    "other": "Remembers your seat and name."
+  },
+  "saving.privacy": "Privacy",
+  "new.opening": "Opening…",
+  "new.title": "New game",
+  "new.kind": {
+    "points": "With points.",
+    "other": "With play money."
+  },
+  "new.kind.switch": {
+    "points": "Use play money instead",
+    "other": "Count points instead"
+  },
+  "new.again": "Filled in with the rules you used last time.",
+  "new.name": "Your name",
+  "new.name.hint": {
+    "points": "You'll be the host",
+    "other": "You'll be the banker"
+  },
+  "new.more": "More settings",
+  "new.create": {
+    "busy": "Creating…",
+    "other": "Create game"
+  },
+  "join.title": "Join a game",
+  "join.code.bad": "Enter the {length}-letter code from the screen of whoever started the game",
+  "join.code.hint": "On the screen of whoever started the game",
+  "join.found": "{name}'s game",
+  "join.found.playing": "already started",
+  "join.found.ended": "finished",
+  "join.found.locked": "locked",
+  "join.found.between": ", ",
+  "join.elsewhere": "This phone is already in game {code}. Joining another one gives up that seat.",
+  "join.stay": "Stay in {code}",
+  "join.rejoin": "Rejoin code",
+  "join.rejoin.hint": "The banker or host gets one from the dots next to your name",
+  "join.wasPlaying": "I was already playing",
+  "join.asNew": "Join as a new player",
+  "join.join": {
+    "busy": "Joining…",
+    "other": "Join game"
+  },
+  "form.access.title": "Who can take money from the bank?",
+  "form.access.banker": "Only the banker",
+  "form.access.banker.hint": "You pay everyone out",
+  "form.access.trusted": "Everyone, on trust",
+  "form.access.trusted.hint": "Players take what they are owed",
+  "form.access.ask": "Everyone, if you approve",
+  "form.access.ask.hint": "Players ask, you say yes or no",
+  "form.scoring.title": "Who adds points?",
+  "form.scoring.anyone": "Everyone, to any score",
+  "form.scoring.self": "Each player, only to their own",
+  "form.scoring.self.hint": "You also add for players without a phone",
+  "form.scoring.self-host": "Each player to their own, and you to any",
+  "form.scoring.host": "Only you",
+  "form.scoring.host.hint": "Everyone else can watch",
+  "form.fixes.title": "Who can undo a payment?",
+  "form.fixes.brief": "The banker or the sender, only within {seconds} seconds",
+  "form.fixes.banker-sender": "The banker at any time, the sender within {seconds} seconds",
+  "form.fixes.banker": "Only the banker, at any time",
+  "form.fixes.anyone": "Anyone, at any time",
+  "form.quick.title": "Quick amount buttons",
+  "form.quick.none": "None",
+  "form.quick.small": "Small",
+  "form.quick.large": "Large",
+  "form.quick.custom": "Custom",
+  "form.quick.custom.hint": "Up to {count} of your own",
+  "form.quick.own": "Your own quick amounts",
+  "form.quick.box": "Quick amount {number}",
+  "form.target": "Play to (optional)",
+  "form.target.hint": "Such as 121. The game goes on until you end it",
+  "form.start": "Everyone starts with",
+  "form.start.late": "Late joiners get",
+  "form.start.bad": {
+    "cents": "Enter an amount, such as 1500 or {example}",
+    "other": "Enter a whole amount, such as 1500"
+  },
+  "form.currency": "Currency",
+  "form.currency.hint": "$ or gold",
+  "form.totals": "Show everyone's totals",
+  "form.totals.hint": "Otherwise each player sees only their own, as with paper money",
+  "form.debt": "Allow debt",
+  "form.debt.hint": "Players can spend more than they have",
+  "form.between": "Banker can move money between players",
+  "form.between.hint": "For players without a phone, such as children. You add them by name, and everyone sees these payments",
+  "form.numbers.title": "Amounts are written",
+  "form.cents": "Use cents",
+  "form.cents.hint": "For amounts such as {example}",
+  "form.autolock": "Lock when the game starts",
+  "form.autolock.hint": "Nobody new can join after that, unless you unlock it",
+  "form.leave.ask": "Leave without saving your changes?",
+  "form.keeps": {
+    "points": "Everyone keeps the score they have.",
+    "other": "Everyone keeps the money they have."
+  },
+  "form.save": "Save rules",
+  "admit.title": "Let {name} in",
+  "admit.start": {
+    "points": "Starting score",
+    "other": "Starting amount"
+  },
+  "admit.start.bad": {
+    "points": "Enter a number, such as 0",
+    "other": "Enter an amount, such as 1500"
+  },
+  "admit.start.hint": "Everyone else started with {amount}",
+  "admit.leftWith": "{name} left with {amount}",
+  "admit.staying": {
+    "points": "{name} is already in this game, but that phone is away. If this is the same person on another phone, they keep their score and the old phone is disconnected.",
+    "other": "{name} is already in this game, but that phone is away. If this is the same person on another phone, they keep their money and the old phone is disconnected."
+  },
+  "admit.back": "Let {name} back in",
+  "admit.with": "Let in with {amount}",
+  "door.almost": "Almost in",
+  "door.waiting": "The game has already started, so {name} has to let you in. This screen changes by itself.",
+  "door.stop": "Stop waiting",
+  "phoneless.add": "Add a player without a phone",
+  "phoneless.title": "Add a player",
+  "phoneless.name": "Name",
+  "phoneless.hint": {
+    "anyone": "Everyone can add points for them",
+    "points": "You add their points",
+    "other": "You see their money, pay for them with Move, and answer when someone asks them for money"
+  },
+  "phoneless.submit": "Add player",
+  "room.opening": "Opening game {code}…",
+  "room.reconnecting": "Reconnecting…",
+  "room.saving": "Saving…",
+  "help.start.title": "Start or join a game",
+  "help.start.1": {
+    "points": "One person taps *New game* and becomes the host. Up to {players} can play.",
+    "other": "One person taps *New game* and becomes the banker. Up to {players} can play."
+  },
+  "help.start.2": {
+    "points": "Everyone else taps *Join with a code* and types the code on the host's screen, or opens the link the host shares.",
+    "other": "Everyone else taps *Join with a code* and types the code on the banker's screen, or opens the link the banker shares."
+  },
+  "help.start.3": {
+    "points": "Joining after the start works too. The host lets you in.",
+    "other": "Joining after the start works too. The banker lets you in."
+  },
+  "help.pay.title": "Pay, or ask for money",
+  "help.pay.1": "Tap *Pay* or *Request*, choose who, and enter the amount. Then tap the same button again to send it.",
+  "help.pay.2": "If you choose several people, each one gets the full amount.",
+  "help.pay.3": "When you ask a player for money, nothing moves until they say yes.",
+  "help.pay.4": "To pay the bank, tap *Pay* and choose *Bank*.",
+  "help.undo.title": "Undo a mistake",
+  "help.undo.1": "Right after paying, tap *Undo* at the top. Later, tap the payment in the list.",
+  "help.undo.2": "Who can undo, and for how long, is up to the banker. In many games it is only {seconds} seconds. Tap your name to see the rules.",
+  "help.bank.title": "Be the banker",
+  "help.bank.1": "*Bank send* pays players from the bank. *Bank collect* takes money from them.",
+  "help.bank.2": "Your own money is separate. *Pay* and *Request* are for that.",
+  "help.bank.3": "Tap your name to change the rules, lock the game or end it. The dots beside a player are for removing them or making them the banker.",
+  "help.points.title": "Count points instead of money",
+  "help.points.1": "For games that use points. Tap *New game*, then *Count points instead*. Everyone sees all the scores.",
+  "help.points.2": "Whoever starts it chooses who can add points: everyone, each player, or only the host. Inside such a game, this help explains the rest.",
+  "help.score.title": "Change a score",
+  "help.score.1": "Tap *Add points*, or a score in the list. Enter the points, then tap the same button again. The notes under the number pad add up.",
+  "help.score.2": "The minus beside it takes points off.",
+  "help.score.3": "If someone else has just added the same points to the same score, Boardbux asks before adding them again.",
+  "help.undoPoints.title": "Undo a mistake",
+  "help.undoPoints.1": "Right after a change, tap *Undo* at the top. Later, tap it in the log. There is no time limit.",
+  "help.undoPoints.2": "Whoever can change a score can also undo a change to it. The log keeps both.",
+  "help.host.title": "Be the host",
+  "help.host.1": "Tap your name to change the rules, lock the game or end it. The dots beside a player are for removing them or making them the host.",
+  "help.phonelessPoints.title": "Play without a phone",
+  "help.phonelessPoints.1": "The host taps their name, then *Add a player without a phone*. The host can always add points for that player, and so can everyone else where the rules let them.",
+  "help.home.title": "Home screen and notifications",
+  "help.home.1": "On an iPhone, open Boardbux in Safari, tap *Share*, then *Add to Home Screen*. On Android, look for the same in the browser menu.",
+  "help.home.2": "Then open it from there and tap your name to turn on notifications. On an iPhone they work only from the Home Screen.",
+  "help.phoneless.title": "Play without a phone",
+  "help.phoneless.1": "The banker turns on *Banker can move money between players* in the rules, then taps their name and *Add a player without a phone*.",
+  "help.phoneless.2": "The banker pays for that player with *Move*.",
+  "help.phones.title": "Change phones, or get back in",
+  "help.phones.1": {
+    "points": "The host taps their name, the dots beside yours, and *Move to a new phone*. That shows a rejoin code.",
+    "other": "The banker taps their name, the dots beside yours, and *Move to a new phone*. That shows a rejoin code."
+  },
+  "help.phones.2": "On your phone, tap *Join with a code*, then *I was already playing*. You still have what you had.",
+  "about.what.title": "What it is",
+  "about.what.1": "Boardbux replaces the paper money in any board game, or the score sheet. Everyone uses their own phone, and nobody has to install anything or make an account.",
+  "about.what.2": "The money is only for the game. Boardbux is not a bank and never handles real money.",
+  "about.costs.title": "What it costs",
+  "about.costs.1": "Nothing. There are no ads. If you like it, a coffee helps pay for running it.",
+  "about.costs.link": "Buy me a coffee on Ko-fi",
+  "about.ai.title": "Made with AI",
+  "about.ai.1": "The code, the texts and the icon were made by Claude, an AI. A person decides what Boardbux does and how it works. It may have mistakes. Every payment is in the history, so you can check.",
+  "about.guarantees.title": "No guarantees",
+  "about.guarantees.1": "Boardbux is free and comes as it is. It can fail, be unavailable or lose a game, and as far as the law allows nobody is liable for that.",
+  "about.others.title": "Made with the work of others",
+  "about.others.1": "The fonts are Figtree and Rokkitt. The app is built with Preact.",
+  "about.others.link": "Licenses",
+  "refuse.sameAccount": "Choose two different accounts",
+  "refuse.oneSide": "Only one side can be several players",
+  "refuse.oneScore": "Change one score at a time",
+  "refuse.nobody": {
+    "everyone": "Nobody else has joined yet",
+    "other": "Choose who first"
+  },
+  "refuse.noAsking": "In a game of points there is nobody to ask",
+  "refuse.askOther": "Ask someone else",
+  "refuse.askBank": "In this game you cannot ask the bank",
+  "refuse.noEntry": "That transaction does not exist",
+  "refuse.reversed": "That payment was already reversed",
+  "refuse.pointsBetween": "Points cannot go from one player to another",
+  "refuse.score": {
+    "host": "Only the host keeps score in this game",
+    "other": "In this game you can only change your own score"
+  },
+  "refuse.between": {
+    "points": "In this game the host cannot move money between players",
+    "other": "In this game the banker cannot move money between players"
+  },
+  "refuse.take": {
+    "points": "Only the host can take money from other players",
+    "other": "Only the banker can take money from other players"
+  },
+  "refuse.mustAsk": {
+    "points": "Ask the host for this money",
+    "other": "Ask the banker for this money"
+  },
+  "refuse.payOut": {
+    "points": "Only the host can pay this out",
+    "other": "Only the banker can pay this out"
+  },
+  "refuse.notPayment": "Only payments can be reversed",
+  "refuse.late": "Too late to undo. It can be paid back instead",
+  "refuse.askFix": {
+    "points": "Ask the host to fix this",
+    "other": "Ask the banker to fix this"
+  },
+  "refuse.lateAskFix": {
+    "points": "Too late to undo. Ask the host to fix this",
+    "other": "Too late to undo. Ask the banker to fix this"
+  },
+  "refuse.gone": "{name} has left the game",
+  "refuse.historyFull": "This game has too many transactions. Start a new one",
+  "refuse.tooMany": "You have made too many payments in this game",
+  "refuse.amount": "Enter an amount above zero",
+  "refuse.whole": "This game uses whole amounts",
+  "refuse.short": {
+    "who=you": "You do not have enough money",
+    "other": "{name} does not have enough money"
+  },
+  "refuse.noPlayer": "That player is not in this game",
+  "refuse.failed": "Something went wrong. Try again",
+  "refuse.unreachable": "Couldn't reach Boardbux. Check your connection and try again",
+  "refuse.tries": "Too many tries. Wait a minute",
+  "refuse.reload": "Reload the page and try again",
+  "refuse.noGame": "No game has this code",
+  "refuse.ended": "This game has ended",
+  "refuse.full": "This game is full ({count} players)",
+  "refuse.locked": "{name} has locked this game, so nobody new can join",
+  "refuse.nameTaken": "Someone is already called {name}. Pick another name",
+  "refuse.doorFull": "Several people are already waiting to be let in. Try again soon",
+  "refuse.rejoin": {
+    "points": "This rejoin code is wrong or too old. Ask the host for a new one",
+    "other": "This rejoin code is wrong or too old. Ask the banker for a new one"
+  },
+  "refuse.wait": {
+    "points": "Wait for the host to let you in",
+    "other": "Wait for the banker to let you in"
+  },
+  "refuse.only.start": {
+    "points": "Only the host can start the game",
+    "other": "Only the banker can start the game"
+  },
+  "refuse.only.add": {
+    "points": "Only the host can add players",
+    "other": "Only the banker can add players"
+  },
+  "refuse.only.admit": {
+    "points": "Only the host can let people in",
+    "other": "Only the banker can let people in"
+  },
+  "refuse.only.rejoin": {
+    "points": "Only the host can make a rejoin code",
+    "other": "Only the banker can make a rejoin code"
+  },
+  "refuse.only.settings": {
+    "points": "Only the host can change the rules",
+    "other": "Only the banker can change the rules"
+  },
+  "refuse.only.access": {
+    "points": "Only the host can change bank access",
+    "other": "Only the banker can change bank access"
+  },
+  "refuse.only.lock": {
+    "points": "Only the host can lock the game",
+    "other": "Only the banker can lock the game"
+  },
+  "refuse.only.end": {
+    "points": "Only the host can end the game",
+    "other": "Only the banker can end the game"
+  },
+  "refuse.only.banker": {
+    "points": "Only the host can choose another host",
+    "other": "Only the banker can choose another banker"
+  },
+  "refuse.only.reopen": {
+    "points": "Only the host can reopen the game",
+    "other": "Only the banker can reopen the game"
+  },
+  "refuse.only.again": {
+    "points": "Only the host can start another game",
+    "other": "Only the banker can start another game"
+  },
+  "refuse.only.cancel": {
+    "points": "Only the host can close the game",
+    "other": "Only the banker can close the game"
+  },
+  "refuse.only.remove": {
+    "points": "Only the host can remove a player",
+    "other": "Only the banker can remove a player"
+  },
+  "refuse.started": "The game has already started",
+  "refuse.notStarted": "The game has not started",
+  "refuse.notRunning": "The game is not running",
+  "refuse.stillRunning": "The game is still running",
+  "refuse.endFirst": "End this game first",
+  "refuse.endInstead": "The game has started. End it instead",
+  "refuse.bankerLeave": {
+    "points": "The host cannot leave. Make someone else the host first",
+    "other": "The banker cannot leave. Make someone else the banker first"
+  },
+  "refuse.kind": "A game cannot change between money and points. Start a new one",
+  "refuse.keepBetween": "\"{setting}\": {reason}",
+  "refuse.openFirst": "{name} has to open Boardbux first",
+  "refuse.notWaiting": "They are no longer waiting",
+  "refuse.noPhoneless": {
+    "points": "In this game the host cannot act for players without a phone",
+    "other": "In this game the banker cannot act for players without a phone"
+  },
+  "refuse.requests": "Too many requests are waiting. Answer some first",
+  "refuse.answered": "This request was already answered",
+  "refuse.notYours": "This request is for someone else",
+  "refuse.declined": "This request was already declined",
+  "refuse.push.none": "This server does not send notifications",
+  "refuse.push.address": "This browser gave an unusable notification address",
+  "refuse.push.service": "This browser's notification service is not supported",
+  "refuse.unknownMessage": "Unknown message",
+  "refuse.unknownReport": "Unknown report",
+  "input.currency": "Enter a currency, such as $ or gold",
+  "input.target": "Enter a whole number, such as 121, or leave it empty",
+  "input.start": {
+    "cents": "Enter a starting amount",
+    "other": "Enter a starting amount without cents"
+  },
+  "input.quick.box": {
+    "cents": "Enter one amount per box, such as 50 or {example}",
+    "other": "Enter one whole amount per box, such as 50"
+  },
+  "input.quick": "Enter up to {count} amounts, each more than 0",
+  "input.name": "Enter your name",
+  "input.name.reserved": "\"{name}\" would confuse the table. Pick another name",
+  "input.choose": "Choose one of the options",
+  "input.between.keep": {
+    "one": "Stays on, because {name} has no phone",
+    "other": "Stays on, because {count} players have no phone"
+  },
+  "closed.moved": "This seat moved to another phone",
+  "closed.gone": "This game no longer exists",
+  "closed.old": "This game was too old and has been deleted",
+  "closed.seat": "This seat is no longer in the game",
+  "closed.stopped": "You stopped waiting",
+  "closed.denied": {
+    "points": "The host did not let you in",
+    "other": "The banker did not let you in"
+  },
+  "closed.left": "You left the game",
+  "closed.removed": {
+    "points": "The host removed you from the game",
+    "other": "The banker removed you from the game"
+  },
+  "closed.cancelled": {
+    "points": "The host closed the game",
+    "other": "The banker closed the game"
+  },
+  "note.answer": "Tap to answer",
+  "note.total": {
+    "points": "Your score is now {total}",
+    "other": "You now have {total}"
+  },
+  "note.updates": "{count} updates",
+  "note.more": "and {count} more"
+}
